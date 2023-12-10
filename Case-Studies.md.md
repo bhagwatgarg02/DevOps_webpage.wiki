@@ -28,18 +28,18 @@ Increased team efficiency and knowledge.
 Common Challenges and Solutions
 Identify common challenges faced by organizations during their DevOps journey and explore effective solutions.
 
-Challenge 1: Resistance to Change
-Solutions:
+## ****Challenge 1: Resistance to Change****
+## **Solutions:**
 Provide comprehensive training on DevOps principles.
 Foster a culture of continuous learning and improvement.
 Highlight success stories from within the organization.
-Challenge 2: Siloed Teams
-Solutions:
+**## Challenge 2: Siloed Teams**
+**## Solutions:**
 Encourage cross-functional collaboration and communication.
 Implement tools that facilitate information sharing.
 Establish shared goals and metrics for all teams.
-Challenge 3: Lack of Automation
-Solutions:
+**## Challenge 3: Lack of Automation**
+**## Solutions:**
 Invest in automation tools for CI/CD, testing, and deployment.
 Prioritize automation in repetitive and error-prone tasks.
 Provide training on automation best practices.

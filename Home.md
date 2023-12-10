@@ -44,6 +44,6 @@ Welcome to the DevOps Knowledge Hub, your central resource for mastering DevOps 
 - [How to Contribute](How-to-Contribute.md)
 
 ## Contact Us
-- [How to Contribute](How-to-Contribute.md)
+- [Contact Us](Contact-Us.md)
 
 Feel free to explore, learn, and contribute to the DevOps Knowledge Hub. Happy DevOps learning!

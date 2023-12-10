@@ -35,13 +35,13 @@ Foster a culture of continuous learning and improvement.
 Highlight success stories from within the organization.
 
 # **## **## Challenge 2: Siloed Teams****
-# **## **## Solutions:****
+## ## **Solutions:**
 Encourage cross-functional collaboration and communication.
 Implement tools that facilitate information sharing.
 Establish shared goals and metrics for all teams.
 
-**## **## Challenge 3: Lack of Automation****
-**## **## Solutions:****
+# **## **## Challenge 3: Lack of Automation****
+## ## ## **Solutions:**
 Invest in automation tools for CI/CD, testing, and deployment.
 Prioritize automation in repetitive and error-prone tasks.
 Provide training on automation best practices.

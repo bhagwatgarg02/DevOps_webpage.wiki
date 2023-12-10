@@ -42,7 +42,7 @@ Welcome to the DevOps Knowledge Hub, your central resource for mastering DevOps 
 
 ## Get Started
 
-- [How to Contribute] (How-to-Contribute.md)
+- [How to Contribute](How-to-Contribute.md)
 - [About Us](About Us.md)
 
 Feel free to explore, learn, and contribute to the DevOps Knowledge Hub. Happy DevOps learning!
